@@ -108,10 +108,7 @@ Over a year  █████████████████ 68%
 | **Predict** | Linear and logistic regression, decision trees, random forest, gradient boosting | scikit-learn |
 | **Work with AI** | Evaluate LLM answers, build basic RAG applications | LangChain, Claude Code |
 
-## Experience and education
-
-**AI/LLM Analyst, Innodata** (remote), January to August 2026
-Checked AI answers for factual errors and hallucinations, wrote prompts for training data, and annotated image, video and text data. Rated exceptional in weekly quality audits.
+## Education
 
 **MSc Data Science, University of Exeter**, 2024 to 2025
 Distinction, with a Global Excellence Scholarship.
